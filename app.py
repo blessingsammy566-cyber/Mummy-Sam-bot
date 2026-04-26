@@ -2,7 +2,9 @@ from flask import Flask, request
 from twilio.twiml.messaging_response import MessagingResponse
 
 app = Flask(__name__)
-
+@app.route('/')
+def home():
+    return 'Mummy Sam Bot is LIVE! ✅'
 def auto_reply(message):
     message = message.lower()
     if "hi" in message or "hello" in message:
