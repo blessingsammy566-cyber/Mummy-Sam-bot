@@ -27,7 +27,3 @@ def whatsapp_bot():
     msg = resp.message()
     msg.body(auto_reply(incoming_msg))
     return str(resp)
-
-@app.route("/")
-def home():
-    return "Mummy Sam Bot is LIVE! ✅"
